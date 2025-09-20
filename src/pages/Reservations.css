@@ -1,0 +1,70 @@
+.reservation-container {
+  padding: 40px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.reservation-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #f4ce14;
+}
+
+.reservation-subtitle {
+  font-size: 22px;
+  margin: 10px 0;
+  color: #495e57;
+}
+
+.reservation-desc {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin: 0 auto;
+  background: #ffe0c1;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.reservation-form label {
+  font-weight: bold;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.reservation-form input,
+.reservation-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.radio-group {
+  display: flex;
+  justify-content: space-around;
+  margin: 15px 0;
+  padding: 10px;
+  background: #ffe0e9;
+  border-radius: 10px;
+}
+
+.confirm-btn {
+  background: #f4ce14;
+  border: none;
+  padding: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.confirm-btn:hover {
+  background: #eab308;
+}
